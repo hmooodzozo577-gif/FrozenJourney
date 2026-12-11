@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a57a8b554bbb0414b96a03a1ecc9c3c9, type: 3}
+  m_Name: FJ_GameBalance
+  m_EditorClassIdentifier: FrozenJourney.Runtime::FrozenJourney.GameBalance
+  walkSpeed: 4
+  slideSpeed: 8
+  jumpHeight: 1.5
+  gravity: 22
+  acceleration: 14
+  deceleration: 18
+  airControl: 0.65
+  turnSpeedDegrees: 600
+  slideSteer: 0.7
+  maxHealth: 100
+  invulnerabilitySeconds: 1
+  sealAttackDamage: 15
+  iceFallDamage: 25
+  maxSlideEnergy: 100
+  slideDrainPerSecond: 20
+  slideRegenPerSecond: 10
+  fishEnergyRestore: 25
+  minEnergyToSlide: 10
+  beakDamage: 1
+  beakRange: 1.3
+  beakRadius: 0.75
+  beakCooldown: 0.45
+  sealHealth: 3
+  sealAttackCooldown: 2
+  sealWindupSeconds: 0.75
+  sealDetectRange: 13
+  iceWarningSeconds: 0.9
+  bearSpeed: 4.6
+  bearStartGap: 16
+  bearCatchDistance: 1.4
+  bearMaxGap: 24
+  snowballCount: 3
+  snowballWarningSeconds: 1.7
+  snowballSpeed: 12
+  snowballRadius: 1.6
+  snowballInterval: 1.6
+  distanceDisplayScale: 4

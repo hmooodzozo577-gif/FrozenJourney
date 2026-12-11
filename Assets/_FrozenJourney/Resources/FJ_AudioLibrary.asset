@@ -1,0 +1,447 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a77b25f5561b2244eb3e57d7d798836e, type: 3}
+  m_Name: FJ_AudioLibrary
+  m_EditorClassIdentifier: FrozenJourney.Runtime::FrozenJourney.AudioLibrary
+  mixer: {fileID: 24100000, guid: 1414a7fd52c379a489ba609248d103a9, type: 2}
+  entries:
+  - id: AMB_Snowstorm
+    category: 2
+    clips:
+    - {fileID: 8300000, guid: 7a17d2927606db54b8595abbbc95a18d, type: 3}
+    volume: 0.55
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: AMB_Wind_Gentle
+    category: 2
+    clips:
+    - {fileID: 8300000, guid: 1a4e31c05c72a4c4d9ddb0a71394b425, type: 3}
+    volume: 0.55
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: AMB_Wind_Strong
+    category: 2
+    clips:
+    - {fileID: 8300000, guid: 8631454d7b9b2a4419194e04bd92529f, type: 3}
+    volume: 0.55
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: MUS_Avalanche
+    category: 3
+    clips:
+    - {fileID: 8300000, guid: 0188b3b027ed5884a924fc2b7b5102c8, type: 3}
+    volume: 0.8
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: MUS_Chase
+    category: 3
+    clips:
+    - {fileID: 8300000, guid: 025ec30e93329eb44ae16872839f79fb, type: 3}
+    volume: 0.8
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: MUS_Exploration
+    category: 3
+    clips:
+    - {fileID: 8300000, guid: 02f529d6d13f9914aab6c1c75ce2688c, type: 3}
+    volume: 0.8
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: MUS_GameOver
+    category: 3
+    clips:
+    - {fileID: 8300000, guid: 7282666cf0477894087b78c15c86097c, type: 3}
+    volume: 0.8
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: MUS_Intro
+    category: 3
+    clips:
+    - {fileID: 8300000, guid: daccb976f92c3374d82ce529094d5da4, type: 3}
+    volume: 0.8
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: MUS_MainMenu
+    category: 3
+    clips:
+    - {fileID: 8300000, guid: 28e316801da7472408a108972f33630b, type: 3}
+    volume: 0.8
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: MUS_Seal
+    category: 3
+    clips:
+    - {fileID: 8300000, guid: f4c8b1185132dfc43abae9dc48a803c7, type: 3}
+    volume: 0.8
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: MUS_Victory
+    category: 3
+    clips:
+    - {fileID: 8300000, guid: 8fd70d1062b9f0d4fa7de6b3fe42e8d1, type: 3}
+    volume: 0.8
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Avalanche_Impact
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: c0d5862cefaa7774a8e8807c301fb9c3, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Avalanche_Rumble
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 99abf9400fb632144aa42dedd1b1b35a, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Bear_Breath
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: f548b1edb036a6d408672633a8af6e17, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 60
+  - id: SFX_Bear_Emerge
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 6b8fd326cbd57d34ea174849cfe10a96, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 60
+  - id: SFX_Bear_Roar
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 89dce9837e86b2949af5606f3f5f9c3f, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 60
+  - id: SFX_Bear_RoarFar
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 3bf9fa34ca32b8e43a203fc64638d686, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 60
+  - id: SFX_Bear_Step
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 11fbd32e086dd5e48b3fd377f178ada0, type: 3}
+    - {fileID: 8300000, guid: 31e2e02e040e2d741b6e564cd50a83c4, type: 3}
+    volume: 0.55
+    pitch: {x: 0.92, y: 1.08}
+    spatial: 1
+    maxDistance: 60
+  - id: SFX_Fish_Collect
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 12af0eea13b2554438bd0e665d35b375, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Ice_Break
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: f19f8eb7436c2f644bcc70c2ec2752a8, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Ice_Crack
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: a223886ff1e705f47a8655f9e5f3ac0d, type: 3}
+    - {fileID: 8300000, guid: e5f0fe13a94dcd74bbd8bee18b5f11e8, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Peck_Hit
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: dc3b1dd95e2357448babb213cfc47eb8, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_Happy
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 20151fe4faea8ce4cab388b7428774c2, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_Hurt
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: a0e087c56b0d5c44ea7aa67a10ee9626, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_Jump
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 67e8320f37aaec24a8706560853b01a9, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_Land
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: dd0cb1d31f2561f4b8572a3d979a3dee, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_Peck
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 344d975bd5eb48947b9eef0b944cd9ab, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_Run_Snow
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 5cd56deb0334c1a45b2d98cf1d1c4df6, type: 3}
+    - {fileID: 8300000, guid: ed784790ad76be643a70dafd2176ddc0, type: 3}
+    - {fileID: 8300000, guid: 08cc4f1be6fd8d14bb424d7a2de6d0c4, type: 3}
+    volume: 0.55
+    pitch: {x: 0.92, y: 1.08}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_Sad
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: c21286f77af1005408299d259d5071ff, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_SlideEnd
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 18c8772c54085e14a9e18c9e2d258994, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_SlideLoop
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 7ae5d824fe2f59b4098c44772bdbabe7, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_SlideStart
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: ca9454e3777bd9f4bb33ebce5d672063, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_Step_Ice
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: e1339e20e69418646b2a87655943b244, type: 3}
+    - {fileID: 8300000, guid: d269ea475a67a244a92904cb8d580860, type: 3}
+    volume: 0.55
+    pitch: {x: 0.92, y: 1.08}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Penguin_Step_Snow
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: f1fc50c11bd4f80438055729380230dc, type: 3}
+    - {fileID: 8300000, guid: 855397305f2aca541baf4611fd049bca, type: 3}
+    - {fileID: 8300000, guid: 4fa51a60514772e4d826d88c11788ab2, type: 3}
+    volume: 0.55
+    pitch: {x: 0.92, y: 1.08}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Rock_Hit
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 194de7bce874a2c45a99070f83442183, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Seal_Attack
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 28bea3639ec105447894b7daedf497db, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Seal_Block
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 137ebeba90a003c48bcce2b9e88cb26d, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Seal_Defeat
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 020ad93574210804c8f2aae126ea4b01, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Seal_Growl
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 1717ab44f13a12345a8ab253e8f4e3ff, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Seal_Hurt
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 27b3299828ea88e4caef8dd391a11336, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Seal_Telegraph
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 7896cd2a068b44f46bd65fafe12f6800, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Snowball_Roll
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: e22f2fe61589d73409f0768cc3e14970, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_Splash
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: 9153b5331b48e284babbde80d01ead68, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 1
+    maxDistance: 35
+  - id: SFX_UI_Back
+    category: 1
+    clips:
+    - {fileID: 8300000, guid: db1eb9eae6433754a9e7a754825ca83b, type: 3}
+    volume: 0.7
+    pitch: {x: 1, y: 1}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_UI_Checkpoint
+    category: 1
+    clips:
+    - {fileID: 8300000, guid: 88b9ea94d9199884ebff27443b569b30, type: 3}
+    volume: 0.7
+    pitch: {x: 1, y: 1}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_UI_Click
+    category: 1
+    clips:
+    - {fileID: 8300000, guid: 19a0310c78498c94aa898beeda0b6179, type: 3}
+    volume: 0.7
+    pitch: {x: 1, y: 1}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_UI_Confirm
+    category: 1
+    clips:
+    - {fileID: 8300000, guid: 050167578e804c444a20a8c0a1bcc29d, type: 3}
+    volume: 0.7
+    pitch: {x: 1, y: 1}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_UI_Hover
+    category: 1
+    clips:
+    - {fileID: 8300000, guid: cc377ea07881d6147afd16e3cec6aa9e, type: 3}
+    volume: 0.45
+    pitch: {x: 1, y: 1}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_UI_LowEnergy
+    category: 1
+    clips:
+    - {fileID: 8300000, guid: 0627741bcc54e1a4c90d8ca415ad58ee, type: 3}
+    volume: 0.7
+    pitch: {x: 1, y: 1}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_UI_Objective
+    category: 1
+    clips:
+    - {fileID: 8300000, guid: 668ec65f1bb94eb4495c7ecf967eeb14, type: 3}
+    volume: 0.7
+    pitch: {x: 1, y: 1}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_UI_Pause
+    category: 1
+    clips:
+    - {fileID: 8300000, guid: 10c1510003d81144cbeefda64ef99e94, type: 3}
+    volume: 0.7
+    pitch: {x: 1, y: 1}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_UI_Resume
+    category: 1
+    clips:
+    - {fileID: 8300000, guid: 648e10645983ab749b4c8a89d75fa9fb, type: 3}
+    volume: 0.7
+    pitch: {x: 1, y: 1}
+    spatial: 0
+    maxDistance: 35
+  - id: SFX_Victory_Celebrate
+    category: 0
+    clips:
+    - {fileID: 8300000, guid: cb7d49b294b692643a05eb67eb51c33a, type: 3}
+    volume: 0.9
+    pitch: {x: 0.97, y: 1.03}
+    spatial: 0
+    maxDistance: 35
